@@ -26,13 +26,13 @@ flowchart LR
     E -. "Governs agent-assisted changes" .-> D
 ```
 
-| # | Repository | Focus | Stack |
-|---|---|---|---|
-| 1 | [`saml-sso-reference`](https://github.com/atomwang8/saml-sso-reference) | Enterprise SAML 2.0 SSO with BFF token mediation, one-time handoff code + PKCE, hardened assertion validation, and XSW1–XSW6 E2E attack tests | Java 21, Spring Boot 3, Spring Security 6, Redis, Keycloak |
-| 2 | [`rbac-authorization-reference`](https://github.com/atomwang8/rbac-authorization-reference) | Post-login authorization: IdP group mapping, permission-based `@PreAuthorize`, branch/ownership/threshold scoping, separation of duties, and decision audit | Java 21, Spring Boot 4, Spring Security, Vue 3, Vite |
-| 3 | [`rbac-aware-mcp-reference`](https://github.com/atomwang8/rbac-aware-mcp-reference) | Policy-enforced Model Context Protocol (MCP) server: caller-scoped tool discovery, PII redaction, Tier-3 HITL approval, SMC/HIBE federated risk, and SHA-256 audit chain | Java 21, Spring Boot 3, MCP (JSON-RPC 2.0), Docker |
-| 4 | [`hibe-smc-rbac-reference`](https://github.com/atomwang8/hibe-smc-rbac-reference) | Privacy-preserving multi-party computation combining HIBE-inspired hierarchical key delegation, RBAC, additive secret sharing (SMC), and tamper-evident audit trails | Java 21, Spring Boot 3, Crypto (`BigInteger` / AES-GCM), Docker |
-| 5 | [`ai-agent-governance-kit`](https://github.com/atomwang8/ai-agent-governance-kit) | Machine-checkable governance for AI coding agents in regulated teams: 4 risk tiers, secret & Taiwan-ID/Luhn PII scanner, `AGENTS.md`, and CI enforcement | Python (stdlib-only), JSON Policy, GitHub Actions |
+| # | Repository | Focus | Stack | Demo |
+|---|---|---|---|---|
+| 1 | [`saml-sso-reference`](https://github.com/atomwang8/saml-sso-reference) | Enterprise SAML 2.0 SSO with BFF token mediation, one-time handoff code + PKCE, hardened assertion validation, and XSW1–XSW6 E2E attack tests | Java 21, Spring Boot 3, Spring Security 6, Redis, Keycloak | [Walkthrough](https://github.com/atomwang8/saml-sso-reference/blob/main/docs/demo.md) |
+| 2 | [`rbac-authorization-reference`](https://github.com/atomwang8/rbac-authorization-reference) | Post-login authorization: IdP group mapping, permission-based `@PreAuthorize`, branch/ownership/threshold scoping, separation of duties, and decision audit | Java 21, Spring Boot 4, Spring Security, Vue 3, Vite | [Walkthrough + Screenshots](https://github.com/atomwang8/rbac-authorization-reference/blob/main/docs/demo.md) |
+| 3 | [`rbac-aware-mcp-reference`](https://github.com/atomwang8/rbac-aware-mcp-reference) | Policy-enforced Model Context Protocol (MCP) server: caller-scoped tool discovery, PII redaction, Tier-3 HITL approval, SMC/HIBE federated risk, and SHA-256 audit chain | Java 21, Spring Boot 3, MCP (JSON-RPC 2.0), Docker | [Walkthrough](https://github.com/atomwang8/rbac-aware-mcp-reference/blob/main/docs/demo.md) |
+| 4 | [`hibe-smc-rbac-reference`](https://github.com/atomwang8/hibe-smc-rbac-reference) | Privacy-preserving multi-party computation combining HIBE-inspired hierarchical key delegation, RBAC, additive secret sharing (SMC), and tamper-evident audit trails | Java 21, Spring Boot 3, Crypto (`BigInteger` / AES-GCM), Docker | [Walkthrough](https://github.com/atomwang8/hibe-smc-rbac-reference/blob/main/docs/demo.md) |
+| 5 | [`ai-agent-governance-kit`](https://github.com/atomwang8/ai-agent-governance-kit) | Machine-checkable governance for AI coding agents in regulated teams: 4 risk tiers, secret & Taiwan-ID/Luhn PII scanner, `AGENTS.md`, and CI enforcement | Python (stdlib-only), JSON Policy, GitHub Actions | [Walkthrough](https://github.com/atomwang8/ai-agent-governance-kit/blob/main/docs/demo.md) |
 
 ---
 
